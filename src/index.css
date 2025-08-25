@@ -1,0 +1,36 @@
+body{
+
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 5rem;
+    text-align: center;
+    background-image: url('./img/test02.avif');
+    background-position: center;
+    background-size: cover;
+    text-align: left;
+    align-items: last baseline;
+    
+    
+    
+}
+
+
+h1{
+   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    
+   
+
+}
+
+p{
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: rgb(18, 29, 16);
+    text-decoration-line: overline underline;
+    text-indent: 50px;
+    word-spacing: 10px;
+}
+

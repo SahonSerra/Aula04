@@ -1,0 +1,19 @@
+h2{
+
+   color: white;
+   text-shadow: 2px 2px 4px #000000;  
+}
+
+ul{
+    
+    list-style-type: none;
+    text-indent: 50px;
+    color: rgb(28, 28, 29);
+    vertical-align: bottom;
+    text-decoration-style: solid;
+    font-weight: bold;
+    color: rgba(26, 24, 24, 0.948);
+    color: white;
+    text-shadow: 2px 2px 4px #e55203;  
+    
+}
